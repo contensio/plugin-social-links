@@ -1,0 +1,25 @@
+{
+    "name": "contensio/plugin-social-links",
+    "label": "Social Links",
+    "description": "Manage site-wide social media links. Add platforms with icons and URLs, control display order and status. Render anywhere in themes via a Blade partial or helper class.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\SocialLinks\\SocialLinksServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\SocialLinks\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^2.0"
+    },
+    "menu": {
+        "placement": "tools",
+        "label": "Social Links",
+        "icon": "bi-share",
+        "route": "contensio-social-links.index",
+        "permission": "plugins.configure"
+    },
+    "removable": true
+}
